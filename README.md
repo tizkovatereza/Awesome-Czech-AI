@@ -49,12 +49,12 @@ A curated list of events, hackathons, and communities focused on AI and tech in 
   - Organized by the AI Team of GLAMI, along with colleagues from Biano and Rossum
   - 833+ members in a public group based in Prague, Czech Republic
   - Brings together Machine Learning enthusiasts from diverse backgrounds
- - [Website](https://www.meetup.com/miton-times/)
+  - [Website](https://www.meetup.com/miton-times/)
 </details>
 
 
 <details>
-  <summary><b>AI Tinkerers Prague</b> - A global community with a strong Prague presence.</summary>
+  <summary><b>AI tinkers Prague</b> - A global community with a strong Prague presence.</summary>
     &nbsp;
   
   - Global community hosting events, hackathons and workshops on AI-related topics
@@ -88,7 +88,7 @@ A curated list of events, hackathons, and communities focused on AI and tech in 
     &nbsp;
   
   - Organizes events on topics of cybernetics, robotics, and AI
-  - Academic institution with strong industry connections
+  - Academic institution with stronh industry connections
   - Hosts workshops, lectures, and conferences
   - [Website](https://www.ciirc.cvut.cz/cs/events/)
 </details>
@@ -106,10 +106,10 @@ A curated list of events, hackathons, and communities focused on AI and tech in 
 ## 👨‍💻 People
 
 <details>
-  <summary><b>Marek Miltner</b> - AI Tinkerers Prague organizer.</summary>
+  <summary><b>Marek Miltner</b> - AI Tinkers Prague organizer.</summary>
     &nbsp;
   
-  - Organizer of AI Tinkerers in Prague
+  - Organizer of AI Tinkers in Prague
   - Contributes significantly to the local AI community
   - Facilitates workshops and hackathons
   - [LinkedIn Profile](https://www.linkedin.com/in/marek-miltner/?locale=cs_CZ)
@@ -149,10 +149,10 @@ A curated list of events, hackathons, and communities focused on AI and tech in 
 </details>
 
 <details>
-  <summary><b>Prague on Luma</b> - Initiative to get Prague listed on Luma's event platform.</summary>
+  <summary><b>Prague on Luma</b> - Initiative to get Prague listed on Luma’s event platform.</summary>
     &nbsp;
   
-  - Luma, a go-to online place for AI and tech events, doesn't currently list Prague. All the other "cool kids" are there - London (67 events a month), Berlin (36 events a month), New York (53 events a month)...
+  - Luma, a go-to online place for AI and tech events, doesn’t currently list Prague. All the other "cool kids" are there - London (67 events a month), Berlin (36 events a month), New York (53 events a month)...
   - Cities are listed based on how many events are hosted there (based on my knowledge).
   - We need more Prague events registered on Luma to get the city listed
   - Consider hosting your next AI event through Luma to increase Prague's visibility
@@ -160,4 +160,17 @@ A curated list of events, hackathons, and communities focused on AI and tech in 
     - https://lu.ma/create
     - Once you have the event, you can feature it on existing Luma calendars, either based on category, topic, or city: https://lu.ma/discover. That will also help other people discover your event.
     - You can also start a Luma calendar for your organization or community: https://lu.ma/create-calendar. People can subscribe to it and get notified about upcoming events.
+</details>
+
+## 📞 Resources
+
+<details>
+  <summary><b>AIfolio.cz</b> - ňserváni directo�� CA AI nástronůo</summary>
+    &nbsp;
+  
+  - Directorĉ 60+ AI nástrojĊ phodne do těí zajima
+  - Mapa kategorii AIůch nástrojĊ (GPT typy, Generatory obrazov, Video, Kod modely, aplicace, ...)
+  - Bıvtí profily s okladní nástroji
+  - Affiliate linky na place nastroje
+  - [Website](https://aifolio.cz)
 </details>

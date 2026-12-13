@@ -161,3 +161,7 @@ A curated list of events, hackathons, and communities focused on AI and tech in 
     - Once you have the event, you can feature it on existing Luma calendars, either based on category, topic, or city: https://lu.ma/discover. That will also help other people discover your event.
     - You can also start a Luma calendar for your organization or community: https://lu.ma/create-calendar. People can subscribe to it and get notified about upcoming events.
 </details>
+
+## 📊 Czech AI Research & Labor Market Briefings
+
+- **[CryptoCzechia — AI & the Czech Labor Market (2026 Report)](https://cryptoczechia.com/articles/week-in-czechia-13-december-2026-crypto-taxes-ai-jobs/?utm_source=github&utm_medium=referral&utm_campaign=awesome_czech_ai)** — Independent EN/CS/RU weekly analysis covering 2026 Czech enterprise AI adoption (35%+ overall, 74% large firms) and ČNB labor-task transformation benchmarks.
